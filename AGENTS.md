@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## REEDRA architecture
+- Use TanStack Start's required file-based pages with standard semantic HTML and the original site's CSS; retain the owner's source design without introducing a separate runtime framework.
+- Share geographic outlines and country data between maps and the directory to keep the regional vision consistent.
+- Store enquiries through validated server functions with no public read access; email the owner only after a successful insert to avoid losing enquiries.
